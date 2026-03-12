@@ -1,0 +1,10 @@
+Idioma de origem => pt
+Frase ou palavra para tradução => oi
+Idioma para tradução => en
+Frase traduzida => oi
+-------------------------------------------
+Idioma de origem => pt
+Frase ou palavra para tradução => Oi que bela tarde né
+Idioma para tradução => en
+Frase traduzida => Hi what a beautiful afternoon right
+-------------------------------------------
